@@ -15,7 +15,7 @@ future: true
 sass:
   sass_dir: css
 
-last_modified_at: 2026-10-20
+last_modified_at: 2026-11-14
 
 kramdown:
   parse_block_html: true
